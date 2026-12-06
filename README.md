@@ -1,3 +1,2 @@
-## Hi I am Inim 
+## Hi I am Mahzaib
 
-A personal AI github assistant that helps you to debug, security checks, review PRs and advanced dependencies checks.
